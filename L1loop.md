@@ -14,7 +14,7 @@ module parameters
 -   vline=<n>, <n>=\[0,1,2\], default 1
     -   0: NONE (no virtual line at all, all interfaces behave like ISDN TAs without any bus connection)
     -   1: VBUS (see below)
-    -   2: VLOOP (each interface is virtually equipped with a [cross connector](/colognechip/mISDN/wiki/Cross-connector), so all data is looped internally)
+    -   2: VLOOP (each interface is virtually equipped with a [cross connector](/colognechip/mISDNuser/wiki/Cross-Connector), so all data is looped internally)
 -   nchannel=<n>, <n>=\[2..30\], default 2
     -   number of bchannels each interface will consist of
 -   debug=<n>, default=0, with n=0xHHHHGGGG
@@ -51,7 +51,7 @@ sample calls
 ### virtual loop device
 `modprobe mISDN_l1loop vline=2`
 
-this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/colognechip/mISDN/wiki/Cross-connector)  plugged. you can test this by [testlayer1](/colognechip/mISDNuser/wiki/testlayer1)
+this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/colognechip/mISDNuser/wiki/Cross-Connector)  plugged. you can test this by [testlayer1](/colognechip/mISDNuser/wiki/testlayer1)
 
 `mISDNuser/examples/testlayer1 --d --b1 --b2`
 
