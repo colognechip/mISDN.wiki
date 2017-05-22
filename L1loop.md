@@ -52,7 +52,7 @@ sample calls
 
 `modprobe mISDN_l1loop vline=2`
 
-this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/cross_connector "wikilink") plugged. you can test this by
+this loads one ISDN hardware interface and acts like a real TA having a [cross connector](https://github.com/colognechip/mISDN/wiki/Cross-connector)  plugged. you can test this by
 
 `mISDNuser/examples/testlayer1 --d --b1 --b2`
 
