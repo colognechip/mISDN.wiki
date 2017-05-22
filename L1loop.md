@@ -13,8 +13,8 @@ module parameters
     -   number of seperate mISDN interfaces to load
 -   vline=<n>, <n>=\[0,1,2\], default 1
     -   0: NONE (no virtual line at all, all interfaces behave like ISDN TAs without any bus connection)
-    -   1: [VBUS](/#VBUS "wikilink")
-    -   2: VLOOP (each interface is virtually equipped with a [cross connector](/cross_connector "wikilink"), so all data is looped internally)
+    -   1: VBUS (see below)
+    -   2: VLOOP (each interface is virtually equipped with a [cross connector](/colognechip/wiki/Cross-connector), so all data is looped internally)
 -   nchannel=<n>, <n>=\[2..30\], default 2
     -   number of bchannels each interface will consist of
 -   debug=<n>, default=0, with n=0xHHHHGGGG
@@ -49,21 +49,19 @@ sample calls
 ------------
 
 ### virtual loop device
-
 `modprobe mISDN_l1loop vline=2`
 
-this loads one ISDN hardware interface and acts like a real TA having a [cross connector](https://github.com/colognechip/mISDN/wiki/Cross-connector)  plugged. you can test this by
+this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/colognechip/wiki/Cross-connector))  plugged. you can test this by
 
 `mISDNuser/examples/testlayer1 --d --b1 --b2`
 
 ### virtual S0 bus
-
 Attention: only one interfaces can be opened as NT when using VBUS vline mode.
 
-`modprobe mISDN_l1loop`
 
+`modprobe mISDN_l1loop`
 this will load 2 interfaces connected to one virtual S0 bus.
 
-`modprobe mISDN_l1loop interfaces=16 nchannel=30`
 
+`modprobe mISDN_l1loop interfaces=16 nchannel=30`
 will do the same but registers 16 interfaces with 30 bchannels each.
