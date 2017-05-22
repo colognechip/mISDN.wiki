@@ -51,7 +51,7 @@ sample calls
 ### virtual loop device
 `modprobe mISDN_l1loop vline=2`
 
-this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/colognechip/wiki/Cross-connector))  plugged. you can test this by
+this loads one ISDN hardware interface and acts like a real TA having a [cross connector](/colognechip/wiki/Cross-connector)  plugged. you can test this by [testlayer1]
 
 `mISDNuser/examples/testlayer1 --d --b1 --b2`
 
