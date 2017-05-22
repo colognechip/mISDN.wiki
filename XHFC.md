@@ -6,13 +6,13 @@ The XHFC driver demonstrates the access of the XHFC ISDN controller using the PC
 **source description**
 ----------------------
 
-* layer1 mISDN driver
+layer1 mISDN driver
  * [xhfc_su.c](https://github.com/colognechip/mISDN/blob/master/drivers/isdn/hardware/mISDN/xhfc_su.c)
  * [xhfc_su.h](https://github.com/colognechip/mISDN/blob/master/drivers/isdn/hardware/mISDN/xhfc_su.h)
-* PCI Bridge 'PCI2PI'
+PCI Bridge 'PCI2PI'
  * [xhfc_pci2pi.c](https://github.com/colognechip/mISDN/blob/master/drivers/isdn/hardware/mISDN/xhfc_pci2pi.c)
  * [xhfc_pci2pi.h](https://github.com/colognechip/mISDN/blob/master/drivers/isdn/hardware/mISDN/xhfc_pci2pi.h)
-* XHFC register definitions
+XHFC register definitions
  * [xhfc24sucd.h](https://github.com/colognechip/mISDN/blob/master/drivers/isdn/hardware/mISDN/xhfc24sucd.h)
 
 ### **using PCI bridge to access XHFC controller**
