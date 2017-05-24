@@ -9,22 +9,22 @@ L1loop gives you the ability perform every action an ISDN hardware may offer by 
 module parameters
 -----------------
 
--   interfaces=<n>, <n>=\[1..64\], default 2
-    -   number of seperate mISDN interfaces to load
--   vline=<n>, <n>=\[0,1,2\], default 1
-    -   0: NONE (no virtual line at all, all interfaces behave like ISDN TAs without any bus connection)
-    -   1: VBUS (see below)
-    -   2: VLOOP (each interface is virtually equipped with a [cross connector](/colognechip/mISDNuser/wiki/Cross-Connector), so all data is looped internally)
--   nchannel=<n>, <n>=\[2..30\], default 2
-    -   number of bchannels each interface will consist of
--   debug=<n>, default=0, with n=0xHHHHGGGG
-    -   H: l1 driver flags described in hfcs_usb.h
-    -   G: common mISDN debug flags described at mISDNhw.h
+- interfaces=\<n\>, \<n\>=\[1..64\], default 2
+  - number of seperate mISDN interfaces to load
+- vline=\<n\>, \<n\>=\[0,1,2\], default 1
+  - 0: NONE (no virtual line at all, all interfaces behave like ISDN TAs without any bus connection)
+  -   1: VBUS (see below)
+  -   2: VLOOP (each interface is virtually equipped with a [cross connector](/colognechip/mISDNuser/wiki/Cross-Connector), so all data is looped internally)
+- nchannel=\<n\>, \<n\>=\[2..30\], default 2
+  - number of bchannels each interface will consist of
+- debug=\<n\>, default=0, with n=0xHHHHGGGG
+  - H: l1 driver flags described in hfcs_usb.h
+  - G: common mISDN debug flags described at mISDNhw.h
 
 VBUS
 ----
 
--   BRI
+- BRI
 
 the first application claiming an interface NT makes that interface vbus' NT forever. here, interface 0 was claimed NT.
 
@@ -36,8 +36,7 @@ interface 0..n B1 TX  -> interface 0..n B1 RX
 interface 0..n B2 TX  -> interface 0..n B2 RX
 ```
 
--   PRI
-
+- PRI
 ```
 interface 0 D  TX  -> interface 1 D  RX
 interface 1 D  TX  -> interface 0 D  RX
