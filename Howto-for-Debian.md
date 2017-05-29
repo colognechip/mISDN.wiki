@@ -70,7 +70,7 @@ make
 
 That´s it. You should have a working mISDN and mISDNuser setup.
 
-Now test the new modules, to make sure they are listed in e.g. `/lib/modules/<YOUR-KERNEL>/extra/`:
+Now test the new modules, to make sure they are listed in e.g. /lib/modules/$(uname -r)/extra/:
 
 ```
 modinfo mISDN_core
