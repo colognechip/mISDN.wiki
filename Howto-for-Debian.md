@@ -40,6 +40,7 @@ apt-get install git build-essential libtool autoconf automake linux-heade
 
 ```
 git clone https://github.com/colognechip/mISDN.git
+git clone https://github.com/colognechip/mISDNuser.git
 cd mISDN
 ```
 As of Debian 8.5, there is an automake version mismatch, fix it via:
@@ -69,7 +70,7 @@ make
 
 That´s it. You should have a working mISDN and mISDNuser setup.
 
-Now test the new modules, to make sure they are listed in e.g. `/lib/modules/<YOUR-KERNEL>/extra/` :
+Now test the new modules, to make sure they are listed in e.g. `/lib/modules/<YOUR-KERNEL>/extra/`:
 
 ```
 modinfo mISDN_core
