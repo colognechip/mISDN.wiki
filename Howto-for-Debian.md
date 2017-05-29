@@ -39,7 +39,7 @@ apt-get install git build-essential libtool autoconf automake linux-heade
 -   mISDN
 
 ```
-git clone [https://github.com/colognechip/mISDN.git](https://github.com/colognechip/mISDN.git)
+git clone https://github.com/colognechip/mISDN.git
 cd mISDN
 ```
 As of Debian 8.5, there is an automake version mismatch, fix it via:
