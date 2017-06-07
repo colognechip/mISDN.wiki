@@ -1,6 +1,6 @@
 # Howto write mISDN layer1 drivers
 * hwskel is a base skeleton implementation of a layer1 mISDN driver.
-* It can register several mISDN ports, and act like an S0 interface having a cross connector plugged, so all data layer2 sends down to layer1 are looped back immediately.
+* It can register several mISDN ports, and act like an S0 interface having a [Cross connector](/colognechip/mISDNuser/wiki/Cross-Connector) plugged, so all data layer2 sends down to layer1 are looped back immediately.
 * hwskel shows what it takes to register an mISDN interface, and how messaging with layer2 is done.
 
 # Source code
@@ -24,6 +24,7 @@ modprobe mISDN_hwskel
 with module parameter numports=n you can create more than one hwskel interface
 
 # test data loop
+using [testlayer1](/colognechip/mISDNuser/wiki/testlayer1), you can check if your virtual ISDN device is registered properly
 ```
 testlayer1 --d --b1 --b2
 ```
